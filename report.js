@@ -25,7 +25,7 @@ const add=(n,a,b,f,g,up)=>{if(!has(a)&&!has(b))return;const c=up===undefined&&!h
 if(full){add('Routes run',K.routes,B.days?B.routes:null,nf);add('Fleet available',K.avail,B.avail,pc,null,true)}
 if(r.acc.length||accOk)add('Accidents reported',r.acc.length,accB?B.acc:null,nf);if(accOk)add('Accidents per 100 routes',K.accR,accB?B.accR:null,one,G.acc);
 if(cost){add('Repair spend, with tax',K.cost,B.costFrom?B.cost:null,usd,G.cost);add('Repair spend per route',cr,cb,usd2,null,false);add('Paid by insurance',K.ins,B.costFrom?B.ins:null,usd)}
-if(has(K.photoR))add('Missed photo inspections per 100 shifts',K.photoR,B.photoR,one,G.photo);if(has(K.formR))add('EOS forms missing',K.formR,B.formR,pc,null,false);if(has(K.absR)){add('No-shows and call-outs',K.no+K.call,has(B.absR)?B.no+B.call:null,nf);add('Shifts missed',K.absR,B.absR,pc,G.abs)}
+if(has(K.photoR))add('Missed photo inspections per 100 shifts',K.photoR,B.photoR,one,G.photo);if(has(K.formR))add('EOS forms missing',K.formR,B.formR,pc,null,false);if(has(r.vio))add('Driving violations posted by dispatch',r.vio,r.vio0,nf,null,false);if(has(K.absR)){add('No-shows and call-outs',K.no+K.call,has(B.absR)?B.no+B.call:null,nf);add('Shifts missed',K.absR,B.absR,pc,G.abs)}
 h2('Key figures',L,y);y+=19;const cx=[R-222,R-142,R-62,R];['Measure',m1,m0,'Target','Result'].forEach((s,i)=>tx(s,i?cx[i-1]:L,y,{s:8.5,c:mut,a:i?'right':'left'}));y+=7;
 Q.forEach(q=>{rule(L,y,R);y+=13.4;tx(q[0],L,y);tx(q[1],cx[0],y,{b:1,a:'right'});tx(q[2],cx[1],y,{c:mut,a:'right'});tx(q[3],cx[2],y,{c:mut,a:'right'});tx(q[4][0],cx[3],y,{b:q[4][0]!='-',c:q[4][1],a:'right'});y+=5.8});rule(L,y,R);y+=30;
 /* trends */
